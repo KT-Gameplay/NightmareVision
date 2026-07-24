@@ -4,10 +4,10 @@ name: Binaries
 on: # Workflow triggers on both when a commit is pushed, or when a pull request is made.
     push:
         branches: 
-            - dev
+            - incident
     pull_request:
         branches:
-            - dev
+            - incident
     
     workflow_dispatch: # Run workflow manually from the actions tab.
     workflow_call: #For release builds
